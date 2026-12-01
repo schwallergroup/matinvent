@@ -1,7 +1,6 @@
 # MatInvent: Accelerating inverse materials design using generative diffusion models with reinforcement learning
 
-[![arXiv](https://img.shields.io/badge/arXiv-2511.03112-b31b1b.svg)](https://arxiv.org/abs/2511.03112)
-<!-- [![DOI](https://img.shields.io/badge/DOI-10.1038/s41467--025--58499--7-blue.svg)](https://www.nature.com/articles/s41467-025-58499-7) -->
+[![DOI](https://img.shields.io/badge/DOI-10.1038/s41467--025--58499--7-blue.svg)](https://www.nature.com/articles/s41467-025-58499-7)
 
 MatInvent is a general and efficient reinforcement learning workflow that optimizes diffusion models for goal-directed crystal generation. MatInvent enables robust optimization for inverse material design tasks with single or multiple target properties. Compatible with diverse diffusion model architectures and property constraints, MatInvent could offer broad applicability in materials discovery.
 
@@ -83,7 +82,11 @@ If you find our work useful, please consider citing it:
 @article{matinvent,
   title={Accelerating inverse materials design using generative diffusion models with reinforcement learning},
   author={Chen, Junwu and Guo, Jeff and Fako, Edvin and Schwaller, Philippe},
-  journal={arXiv preprint arXiv:2511.03112},
-  year={2025}
+  journal={Nature Machine Intelligence},
+  year={2026},
+  volume={8},
+  pages={1812--1822},
+  doi={10.1038/s42256-026-01334-5},
+  publisher={Nature Publishing Group UK, London}
 }
 ```
